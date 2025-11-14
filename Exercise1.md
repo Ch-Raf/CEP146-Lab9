@@ -15,3 +15,8 @@
    
    Prompt: Give me lists of medium-level recipes, using egg, shallot, pepper, and cheese. I don't like peanut and vegetable
 
+## Pair Discussion
+
+- Scenario one and three both clear. Scenario two my prompt is clearer
+- On scenario two, how long/short we want the presentation to be, as well as the word count (need to make sure to double it and reduce to make sure it hits the intended word count)
+- Add cooking method (fry/stew/grill/boil) for scenario 3 and word or time count for scenario 2
